@@ -19,8 +19,8 @@ homepage designs were built from a single Astro codebase for the client to revie
 - Three variant pages (Industrial, Rustic, Modern) refactored from the original HTML mockups,
   presented behind a landing / compare page for the client to choose from
 - Dependency source vendored for local reference (gitignored)
-- Published to public repo `blainecurren/sandoval-sites`; GitHub Pages live at
-  <https://blainecurren.github.io/sandoval-sites/>, deploying on `push: main`
+- Published to public repo `blainecurren/sandoval-sites`; GitHub Pages target is
+  <https://blainecurren.github.io/sandoval-sites/>; deploys paused 2026-12-21 (workflow is manual-only)
 - Architecture mapped into Obsidian (`Breakdown/`, 14 notes covering all 10 source files)
 - **All six defects found by that mapping cleared** (Sprint 1 Area A, PR #1) — favicon
   double-slash, three inconsistent copyright-year implementations, a hardcoded service count,

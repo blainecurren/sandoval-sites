@@ -19,7 +19,8 @@ there, never inline in the page.
 ```bash
 npm run build    # → dist/  (static, hostable on any static host)
 ```
-Hosted on **GitHub Pages** at `https://blainecurren.github.io/sandoval-sites/`.
+Built for **GitHub Pages** at `https://blainecurren.github.io/sandoval-sites/`. Deploys are paused
+(2026-12-21): the workflow runs only when started by hand.
 A custom domain has not been set up — `astro.config.mjs` still carries `base: '/sandoval-sites'`.
 
 ## Before launch

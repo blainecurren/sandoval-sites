@@ -13,7 +13,8 @@ root. Rustic, Modern, and the compare page are gone — recoverable from git his
 - **Astro 6** (static output) + **Tailwind CSS v4** (via `@tailwindcss/vite`, CSS-first `@theme`)
 - Node ≥ 22.12 · no JavaScript bundles or `<script>` tags — the only JS is a one-line inline
   `onclick` on each mobile menu link that closes the menu on tap · no external font/asset requests
-- Deploys to **GitHub Pages** at `https://blainecurren.github.io/sandoval-sites/`
+- Built for **GitHub Pages** at `https://blainecurren.github.io/sandoval-sites/` — deploys are
+  paused (see Deploy)
 
 ## Project Structure
 ```
@@ -60,8 +61,10 @@ dependency source for local reference — grep the real implementation instead o
 **Gitignored**: lives beside the code, never pushed, never seen by CI. Refresh with `/vendor-deps`.
 
 ## Deploy
-GitHub Pages (public repo `blainecurren/sandoval-sites`). Static build via GitHub Actions on
-`push: main`. Not a PHI or Azure project — no compliance gate, no Azure deploy doctrine.
+**Paused since 2026-12-21 — this repo should have no deployed site.** The GitHub Pages workflow
+(`.github/workflows/deploy.yml`) runs only when started by hand; a merge to `main` publishes
+nothing. Public repo `blainecurren/sandoval-sites`. Not a PHI or Azure project — no compliance
+gate, no Azure deploy doctrine.
 
 ## Gotchas
 - **Vite is pinned to `7.3.5` via `overrides`.** Astro 6.4.7's range floats Vite to 8.x
