@@ -76,10 +76,6 @@ GitHub Pages (public repo `blainecurren/sandoval-sites`). Static build via GitHu
 - Conventional commits, no AI attribution.
 
 ## Workflow Commands
-- /standup      — morning brief: sprint health, what shipped, where to pick up
-- /ship         — commit + open the PR + update repo docs (global command; the PR is the record)
-- /sprint-start — kick off a new sprint
-- /sprint-close — close sprint, build changelog from journal
-- /breakdown    — deep-map this project into Obsidian
-- /changelog    — view or update CHANGELOG.md
-- /vault-audit  — clean up stale/orphaned Obsidian files
+- /feature      — start a feature: card (scope, done-when), then build
+- /ship         — commit + open the PR + update repo docs (the PR is the record)
+- /handoff      — write or refresh HANDOFF.md for a cold-start session
