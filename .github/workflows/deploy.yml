@@ -1,8 +1,8 @@
 name: Deploy to GitHub Pages
 
+# Deploys are paused (2026-12-21): manual runs only. To publish on merge again,
+# restore `push: branches: [main]` under `on:`.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 # Allow GITHUB_TOKEN to deploy to Pages and use OIDC for the deployment.

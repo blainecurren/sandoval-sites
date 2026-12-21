@@ -13,7 +13,8 @@ root. Rustic, Modern, and the compare page are gone — recoverable from git his
 - **Astro 6** (static output) + **Tailwind CSS v4** (via `@tailwindcss/vite`, CSS-first `@theme`)
 - Node ≥ 22.12 · no JavaScript bundles or `<script>` tags — the only JS is a one-line inline
   `onclick` on each mobile menu link that closes the menu on tap · no external font/asset requests
-- Deploys to **GitHub Pages** at `https://blainecurren.github.io/sandoval-sites/`
+- Built for **GitHub Pages** at `https://blainecurren.github.io/sandoval-sites/` — deploys are
+  paused (see Deploy)
 
 ## Project Structure
 ```
@@ -60,8 +61,10 @@ dependency source for local reference — grep the real implementation instead o
 **Gitignored**: lives beside the code, never pushed, never seen by CI. Refresh with `/vendor-deps`.
 
 ## Deploy
-GitHub Pages (public repo `blainecurren/sandoval-sites`). Static build via GitHub Actions on
-`push: main`. Not a PHI or Azure project — no compliance gate, no Azure deploy doctrine.
+**Paused since 2026-12-21 — this repo should have no deployed site.** The GitHub Pages workflow
+(`.github/workflows/deploy.yml`) runs only when started by hand; a merge to `main` publishes
+nothing. Public repo `blainecurren/sandoval-sites`. Not a PHI or Azure project — no compliance
+gate, no Azure deploy doctrine.
 
 ## Gotchas
 - **Vite is pinned to `7.3.5` via `overrides`.** Astro 6.4.7's range floats Vite to 8.x
@@ -76,10 +79,6 @@ GitHub Pages (public repo `blainecurren/sandoval-sites`). Static build via GitHu
 - Conventional commits, no AI attribution.
 
 ## Workflow Commands
-- /standup      — morning brief: sprint health, what shipped, where to pick up
-- /ship         — commit + open the PR + update repo docs (global command; the PR is the record)
-- /sprint-start — kick off a new sprint
-- /sprint-close — close sprint, build changelog from journal
-- /breakdown    — deep-map this project into Obsidian
-- /changelog    — view or update CHANGELOG.md
-- /vault-audit  — clean up stale/orphaned Obsidian files
+- /feature      — start a feature: card (scope, done-when), then build
+- /ship         — commit + open the PR + update repo docs (the PR is the record)
+- /handoff      — write or refresh HANDOFF.md for a cold-start session
